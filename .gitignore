@@ -1,0 +1,11 @@
+# Java
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Arquivos de compilação
+out/
+target/
+build/
